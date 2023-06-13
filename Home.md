@@ -30,7 +30,7 @@
 
   `function Kaique() { document.getElementById("Santos").innerHTML=Date() }`
 
-Dar um " CTRL S" para salvar as alteraçoes;
+Agora você Dar um " CTRL S" para salvar as alteraçoes;
 
 * Passo 11: Abrir seu site e teste para ver se tudo esta fucionando e se esta como desejado;
 
@@ -43,3 +43,4 @@ Dar um " CTRL S" para salvar as alteraçoes;
 * Passo 15: Feito isso colocar a sua pasta html dentro da pasta "htdocs" localizada dentro da pasta "xampp" localizada no "disco local (C:)";
 
 * Passo 16: Para testar escrever no se navegador "LOCALHOST/nome da pasta colocada dentro do xamp" lembrando que nao pode conter espaçamento no nome da pasta,pronto está criada o seu site html com java scrpit.
+

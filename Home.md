@@ -12,7 +12,7 @@
 
 * Passo 2: Em seguida criar um documento Java script com o nome desejado;
 
-* Passo 3: Criar uma frase e um botão basicos para exibir na sua pagina html o comando do botão sera ( "<button type="button" onclick="NOME QUE DESEJAR ()">data e hora</button>" );
+* Passo 3: Criar uma frase e um botão basicos para exibir na sua pagina html o comando do botão sera `( "<button type="button" onclick="NOME QUE DESEJAR ()">data e hora</button>" );`
 
 * Passo 4: Vá no google e pesquise "w3schools java script" e pegue o codigo do Botão na parte de baixo da pagína;
 
@@ -20,7 +20,7 @@
 
 * Passo 6: Agoras iremos fazer a conexão do documento java e do documento html para ser exibida na sua pagína;
 
-* Passo 7: Iremos colocar o seguinte comando ( "<script src="NOME DESEJADO.JS"></script>" ) dentro do comando "body";
+* Passo 7: Iremos colocar o seguinte comando `( "<script src="NOME DESEJADO.JS"></script>" )` dentro do comando "body";
 
 * Passo 8: Com isso você dara um "CTRL S" para salvar as alteraçoes que você fez;
 
@@ -28,7 +28,7 @@
 
 * Passo 10: Dentro desse documento você irar colocar o seguinte comando;
 
-  function Kaique() { document.getElementById("Santos").innerHTML=Date() }
+  `function Kaique() { document.getElementById("Santos").innerHTML=Date() }`
 
 Dar um " CTRL S" para salvar as alteraçoes;
 

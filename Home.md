@@ -4,11 +4,11 @@
 
 * Passo 1: Primeiro precisamos criar um documento HTML usando os comandos e as metas tags basicas
 
-    <!DOCTYPE html> <html lang="pt-br"> <head> <meta name="author" content="Wendell nunes"> <meta name="description" content=""> <meta name="keywords" content=""> <meta charset="UTF-8"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <`!DOCTYPE html> <html lang="pt-br"> <head> <meta name="author" content="Wendell nunes"> <meta name="description" content=""> <meta name="keywords" content=""> <meta charset="UTF-8"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <meta name="viewport" content="width=device-width, initial-scale=1.0">`
 
-</head>
+`</head>`
 
-<body> <h3>click no botão para exibir data e hora</h3>;
+`<body> <h3>click no botão para exibir data e hora</h3>;`
 
 * Passo 2: Em seguida criar um documento Java script com o nome desejado;
 
